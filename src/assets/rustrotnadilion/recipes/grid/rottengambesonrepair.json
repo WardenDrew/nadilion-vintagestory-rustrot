@@ -1,0 +1,17 @@
+[
+	{
+		ingredientPattern: "G,L",
+		recipeGroup: 2,
+		ingredients: {
+			"G": { type: "item", code: "rustrotnadilion:rotarmor-body-rottengambeson" },
+			"L": { type: "item", code: "rustrotnadilion:rottenskin" }
+		},
+		width: 1,
+		height: 2,
+		shapeless: true,
+		copyAttributesFrom: 'G',
+		averageDurability: false,
+		name: "rotten gambeson body armor repair",
+		output: { type: "item", code: "rustrotnadilion:rotarmor-body-rottengambeson"  }
+	}
+]

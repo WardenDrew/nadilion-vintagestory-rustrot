@@ -1,0 +1,344 @@
+[
+
+    {
+        "op": "replace",
+        "file": "entities/land/rotten/rotwalker.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+
+    {
+        "op": "replace",
+        "file": "entities/land/rotten/rotpillar.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+    {
+        "op": "replace",
+        "file": "entities/land/rotten/miasma.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+
+    {
+        "op": "replace",
+        "file": "entities/land/rotten/rotbeast.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+    {
+        "op": "replace",
+        "file": "entities/land/rotten/rotcrawler.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+
+
+
+
+    {
+        "op": "replace",
+        "file": "entities/land/rust/boiler2.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+
+    {
+        "op": "replace",
+        "file": "entities/land/rust/golem.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+    {
+        "op": "replace",
+        "file": "entities/land/rust/itinerant.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+
+    {
+        "op": "replace",
+        "file": "entities/land/rust/mimic.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+    {
+        "op": "replace",
+        "file": "entities/land/rust/roamer.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+
+    {
+        "op": "replace",
+        "file": "entities/land/rotten/bonemass.json",
+        "path": "/server/spawnconditions/runtime/lightLevelType",
+        "value": "onlyBlockLight",
+         "side": "Server"
+    },
+
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotpillar.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.00033,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotpillar.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotpillar.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rotten/rotwalker.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.0005,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotwalker.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotwalker.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rotten/rotbeast.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.0003,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotbeast.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotbeast.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rotten/rotcrawler.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.0003,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotcrawler.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/rotcrawler.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rotten/miasma.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.0001,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/miasma.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/miasma.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rust/boiler2.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.00006,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/boiler2.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/boiler2.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rust/golem.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.0002,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/golem.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/golem.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rust/itinerant.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.0005,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/itinerant.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/itinerant.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rust/mimic.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.0001,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/mimic.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/mimic.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+
+{
+
+    "op": "replace",
+    "file": "entities/land/rust/roamer.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.0005,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/roamer.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rust/roamer.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/bonemass.json",
+    "path": "/server/spawnconditions/runtime/chance",
+    "value": 0.00006,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/bonemass.json",
+    "path": "/server/spawnconditions/runtime/maxLightLevel",
+    "value": 4,
+     "side": "Server"
+},
+{
+    "op": "replace",
+    "file": "entities/land/rotten/bonemass.json",
+    "path": "/server/spawnconditions/runtime/minLightLevel",
+    "value": 0,
+     "side": "Server"
+}
+]
+
